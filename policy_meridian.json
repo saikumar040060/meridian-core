@@ -1,0 +1,11 @@
+{
+  "allowed_origins": ["https://web-sample.example-bank.com"],
+  "allowed_path_prefixes": ["/"],
+  "blocked_path_prefixes": ["/admin", "/system-settings"],
+  "allowed_actions": ["navigate", "click", "fill", "select", "press", "read"],
+  "risky_name_patterns": [
+    "^create", "^submit", "^delete", "^remove", "^post transfer$",
+    "^open share$", "^save changes$", "^apply hold$", "^approve",
+    "^close account$", "^override", "^confirm"
+  ]
+}
