@@ -8,6 +8,15 @@ action. The model discovers *how* to do a task once; after that a deterministic
 engine replays the approved workflow with no model in the loop, and anything
 irreversible pauses for a human decision.
 
+## Demo videos
+
+- **Phone confirmation meets runtime authorization** — how a sensitive action
+  pauses for a human "yes" before anything irreversible:
+  https://www.youtube.com/watch?v=wj4PAPilTOY
+- **Agents for Humans — full walkthrough** — discovery → typed capability
+  artifact → deterministic replay, with the human-handoff console:
+  https://www.youtube.com/watch?v=rMSkunBFztA
+
 It is an end-to-end implementation of the **record-once / replay-many** model
 for operating legacy UIs that have no API:
 
